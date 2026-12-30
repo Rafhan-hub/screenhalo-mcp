@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Rafhan-hub/screenhalo-mcp",
+  "name": "app.screenhalo/screenhalo-mcp",
   "description": "Record your Mac screen with ScreenHalo: zoom in on key moments and export an MP4.",
   "repository": {
     "url": "https://github.com/Rafhan-hub/screenhalo-mcp",
