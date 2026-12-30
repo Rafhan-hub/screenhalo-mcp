@@ -5,7 +5,9 @@ Let Claude, Claude Code, Cursor or any other MCP app record your Mac screen with
 pick a shape and background, and export a ready-to-share video.
 
 The MCP server ships **inside the ScreenHalo app** (macOS 14 Sonoma or later, version 1.0.4+).
-This repository only holds the documentation. ScreenHalo itself is closed source.
+This repository holds its source (`Sources/screenhalo-mcp/main.swift`, MIT): a small stdio server
+that passes each tool call to the running ScreenHalo app. The app itself (recording, zoom,
+editor, export) is closed source and is needed for the tools to do anything.
 
 ![ScreenHalo Settings › AI assistants](images/ai-assistants.png)
 
@@ -73,6 +75,15 @@ Prompts: `record_demo`, `readme_gif`.
 Recording, auto zoom and 720p/1080p MP4 export are free (with a small ScreenHalo badge).
 Pro removes the badge and adds 4K, GIF, ProRes, vertical/square shapes and more:
 https://screenhalo.app/pricing
+
+## Build from source
+
+```sh
+swift build -c release
+.build/release/screenhalo-mcp   # needs ScreenHalo installed
+```
+
+Most people should use the copy inside the app instead.
 
 ## Help
 
